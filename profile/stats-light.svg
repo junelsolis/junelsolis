@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Junel Solis&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 143, Total Commits  (last year) : 1038, Total PRs: 350, Total Issues: 653, Contributed to (last year): 31</desc>
+        <desc id="descId">Total Stars Earned: 143, Total Commits  (last year) : 1010, Total PRs: 350, Total Issues: 653, Contributed to (last year): 31</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 28.913973029857907;
+        stroke-dashoffset: 29.104178185201448;
       }
     }
   
